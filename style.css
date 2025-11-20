@@ -1,0 +1,116 @@
+html {
+  min-height: 100%;
+  background: #001b7a;
+  background: linear-gradient(
+    198deg,
+    rgba(0, 27, 122, 1) 0%,
+    rgba(181, 83, 237, 1) 100%
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 668px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1110px;
+  }
+}
+
+.hidden {
+  display: none;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  margin: -1px;
+}
+
+ul {
+  display: flex;
+  padding: 0;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+li {
+  width: 200px;
+  height: 300px;
+  padding: 5px 15px;
+  border-radius: 20px;
+  list-style-type: none;
+  box-shadow: inset -2px -2px 2px rgb(255 255 255 / 25%),
+    -2px -2px 2px rgb(255 255 255 / 25%);
+  color: white;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+  background-color: rgb(255 255 255 / 20%);
+  backdrop-filter: blur(10px);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto 20px;
+  padding: 20px;
+  max-width: 250px;
+  gap: 15px;
+  border-radius: 20px;
+  box-shadow: inset -2px -2px 2px rgb(255 255 255 / 25%),
+    -2px -2px 2px rgb(255 255 255 / 25%);
+  background-color: rgb(255 255 255 / 20%);
+  backdrop-filter: blur(10px);
+}
+
+input {
+  background: none;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  box-shadow: inset 2px 5px 10px rgba(5, 5, 5, 0.6);
+  color: #fff;
+}
+
+button {
+  padding: 10px;
+  background: linear-gradient(
+    90deg,
+    rgba(222, 0, 75, 1) 0%,
+    rgba(191, 70, 255, 1) 49%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  background-size: 200%;
+  background-position: 0%;
+  border: none;
+  font-size: 16px;
+  border-radius: 20px;
+  color: rgb(37, 37, 37);
+  text-shadow: 0 0 10px rgba(37, 37, 37, 0.4);
+  box-shadow: 0 0px 7px -5px rgba(0, 0, 0, 0.5);
+  transition: background-position 400ms ease;
+}
+
+button:hover {
+  background-position: 100%;
+}
+
+#contacts-button {
+  display: block;
+  margin: 0 auto;
+}

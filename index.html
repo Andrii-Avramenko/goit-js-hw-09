@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ДЗ 9</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form action="" id="form">
+        <input
+          type="text"
+          name="firstName"
+          id="firstName"
+          placeholder="Введіть ім'я"
+        />
+        <input
+          type="text"
+          name="lastName"
+          id="lastName"
+          placeholder="Введіть прізвище"
+        />
+        <input
+          type="tel"
+          name="number"
+          id="number"
+          placeholder="Введіть номер телефону"
+        />
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="Введіть електронну пошту"
+        />
+        <button type="submit" id="submit-button">Відправити</button>
+      </form>
+      <button type="button" id="contacts-button">Показати всі контакти</button>
+      <ul id="contacts-list"></ul>
+      <script type="module" src="./script.js"></script>
+    </div>
+  </body>
+</html>
