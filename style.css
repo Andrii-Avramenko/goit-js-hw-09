@@ -28,17 +28,6 @@ html {
   }
 }
 
-.hidden {
-  display: none;
-  white-space: nowrap;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  border: 0;
-  padding: 0;
-  margin: -1px;
-}
-
 ul {
   display: flex;
   padding: 0;
@@ -50,7 +39,8 @@ ul {
 li {
   width: 200px;
   height: 300px;
-  padding: 5px 15px;
+  position: relative;
+  padding: 5px 15px 0;
   border-radius: 20px;
   list-style-type: none;
   box-shadow: inset -2px -2px 2px rgb(255 255 255 / 25%),
@@ -88,6 +78,8 @@ input {
 }
 
 button {
+  display: flex;
+  width: 100%;
   padding: 10px;
   background: linear-gradient(
     90deg,
@@ -99,6 +91,7 @@ button {
   background-position: 0%;
   border: none;
   font-size: 16px;
+  justify-content: center;
   border-radius: 20px;
   color: rgb(37, 37, 37);
   text-shadow: 0 0 10px rgba(37, 37, 37, 0.4);
@@ -110,7 +103,27 @@ button:hover {
   background-position: 100%;
 }
 
-#contacts-button {
+.contacts-button {
   display: block;
+  width: auto;
   margin: 0 auto;
+}
+
+.delete-button {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 40px);
+}
+
+.hidden {
+  display: none;
+  white-space: nowrap;
+  width: 1;
+  height: 1;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  margin: -1px;
 }
